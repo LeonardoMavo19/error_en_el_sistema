@@ -1,0 +1,269 @@
+{
+  "characters": [
+    {
+      "id": 1,
+      "name": "Carlos 'El Senior' Mendoza",
+      "archetype": "El Senior Agotado",
+      "age": 52,
+      "department": "Infraestructura",
+      "image": "character_01",
+      "personalityTraits": [
+        "siempre cansado",
+        "trabaja desde antes de que existieran los PCs",
+        "odian los cambios",
+        "usa contraseñas simples",
+        "hace copias de seguridad manuales"
+      ],
+      "habits": [
+        "llega tarde porque lleva a los nietos al colegio",
+        "tiene café en el escritorio",
+        "repite 'en mis tiempos' seguido",
+        "no entiende los memes",
+        "guarda todo en disquetes"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Patricia 'La Gerenta' Ruiz",
+      "archetype": "La Gerente Boomer",
+      "age": 48,
+      "department": "Dirección",
+      "image": "character_02",
+      "personalityTraits": [
+        "piensa que el email es tecnología de punta",
+        "no sabe cerrar una ventana",
+        "comparte su pantalla sin querer",
+        "llama a todo 'el internet'",
+        "imprime los correos importantes"
+      ],
+      "habits": [
+        "tiene fotos de familia como fondo de pantalla",
+        "pide ayuda para hacer 'eso del copia y pega'",
+        "tiene el volumen muy alto",
+        "no distingue entre mayúsculas y minúsculas",
+        "responde todos los emails con 'ok'"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ana 'RRHH' Martínez",
+      "archetype": "La de RRHH Entusiasta",
+      "age": 28,
+      "department": "Recursos Humanos",
+      "image": "character_03",
+      "personalityTraits": [
+        "organiza team buildings",
+        "habla de bienestar mental",
+        "hace cumplir las políticas",
+        "comparte memes de oficina",
+        "es muy amigable con todos"
+      ],
+      "habits": [
+        "pone música alta sin auriculares",
+        "celebra los cumpleaños",
+        "habla de su gato en reuniones",
+        "usa emojis en emails formales",
+        "hace muchas preguntas personales"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Miguel 'El Tech' Gómez",
+      "archetype": "El Desarrollador Bohemio",
+      "age": 32,
+      "department": "Desarrollo",
+      "image": "character_04",
+      "personalityTraits": [
+        "trabaja de noche",
+        "viste jeans con agujeros",
+        "tiene múltiples monitores",
+        "bebe energía sin azúcar",
+        "habla en código con otros devs"
+      ],
+      "habits": [
+        "duerme en la oficina",
+        "come pizza a las 3am",
+        "tiene una planta mora en el escritorio",
+        "no usa mouse, solo teclado",
+        "dice 'esto funciona en mi máquina'"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Laura 'La Newbie' Sánchez",
+      "archetype": "La Becaria Tecnológica",
+      "age": 22,
+      "department": "Soporte Nivel 1",
+      "image": "character_05",
+      "personalityTraits": [
+        "nacida con el smartphone en la mano",
+        "aprende rápido pero inexperta",
+        "tiene ansiedad por preguntar",
+        "documenta todo en Notion",
+        "es muy curiosa"
+      ],
+      "habits": [
+        "anota todo en post-its",
+        "pregunta 'por qué?' muchas veces",
+        "tiene stickers en su laptop",
+        "usa Discord para todo",
+        "hace screenshots de todo"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Roberto 'El security' Fernández",
+      "archetype": "El de Seguridad Paranóico",
+      "age": 45,
+      "department": "Ciberseguridad",
+      "image": "character_06",
+      "personalityTraits": [
+        "cambia su contraseña cada semana",
+        "no confía en nadie",
+        "bloquea PCs a distancia",
+        "hace auditorías sorpresa",
+        "tiene palabras para todo"
+      ],
+      "habits": [
+        "dice 'eso es una brecha de seguridad'",
+        "tapla la cámara web",
+        "usa gestor de contraseñas",
+        "revisa logs por entretenimiento",
+        "desconfía de los USBs"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Sofía 'La multitarea' López",
+      "archetype": "La Queen del Multitasking",
+      "age": 35,
+      "department": "Operaciones",
+      "image": "character_07",
+      "personalityTraits": [
+        "tiene 50 pestañas abiertas",
+        "responde msgs mientras habla",
+        "organiza todo en tablas",
+        "no sabe descansar",
+        "es muy eficiente pero stressful"
+      ],
+      "habits": [
+        "come mientras trabaja",
+        "hace varias cosas a la vez",
+        "tiene múltiples dispositivos",
+        "planifica con semanas de anticipación",
+        "no tolerante a perder tiempo"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Javier 'El legacy' Torres",
+      "archetype": "El del Sistema Legacy",
+      "age": 58,
+      "department": "Mainframe",
+      "image": "character_08",
+      "personalityTraits": [
+        "conoce el COBOL",
+        "trabaja con sistemas de los 80",
+        "no quiere aprender cosas nuevas",
+        "esencial pero incomprendido",
+        "tiene secretos del servidor"
+      ],
+      "habits": [
+        "habla de 'cuando esto era un mainframe'",
+        "tiene café negro puro",
+        "no usa internet, usa la red interna",
+        "documenta en papel",
+        "conoce TODOS los atajos físicos"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Elena 'La data' Núñez",
+      "archetype": "La Analista de Datos",
+      "age": 30,
+      "department": "Business Intelligence",
+      "image": "character_09",
+      "personalityTraits": [
+        "ve patrones en todo",
+        "trabaja con Excel avanzado",
+        "hace dashboards",
+        "habla en métricas",
+        "no cree en corazonadas"
+      ],
+      "habits": [
+        "guarda archivos con fechas",
+        "hace tablas dinámicas mentalmente",
+        "comparte gráficos en reuniones",
+        "dice 'los datos dicen que'",
+        "tiene laptop con muchos núcleos"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Diego 'El cloud' Ramírez",
+      "archetype": "El DevOps Cloud",
+      "age": 29,
+      "department": "Cloud Infrastructure",
+      "image": "character_10",
+      "personalityTraits": [
+        "vive en AWS",
+        "automatiza TODO",
+        "habla de containers",
+        "no toca servers físicos",
+        "hace CI/CD en sueño"
+      ],
+      "habits": [
+        "dice 'esto escala'",
+        "usa terminal todo el tiempo",
+        "tiene stickers de Kubernetes",
+        "no sabe cómo es un datacenter",
+        "deploya los viernes (y se arrepiente)"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Carmen 'La oficina' Díaz",
+      "archetype": "La de Administración",
+      "age": 50,
+      "department": "Administración",
+      "image": "character_11",
+      "personalityTraits": [
+        "sabe dónde está todo",
+        "organiza la oficina",
+        "conoce todos los rumores",
+        "tiene las llaves de todo",
+        "hace los pedidos de supplies"
+      ],
+      "habits": [
+        "llega primero, sale última",
+        "tiene plantas en la oficina",
+        "hace café para todos",
+        "sabe cuándo alguien está de bajón",
+        "tiene un cajón con snacks"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Pablo 'El Junior' Castillo",
+      "archetype": "El Junior con Suerte",
+      "age": 24,
+      "department": "Desarrollo Junior",
+      "image": "character_12",
+      "personalityTraits": [
+        "está aprendiendo",
+        "pregunta mucho",
+        "tiene suerte resolviendo bugs",
+        "copia código de StackOverflow",
+        "quiere impresionar a todos"
+      ],
+      "habits": [
+        "hace preguntas en Slack",
+        "celebra los pequeños wins",
+        "tiene tutoriales abiertos siempre",
+        "dice 'ya casi lo resuelvo'",
+        "trabaja con música"
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Error en el Sistema</string>
+    <string name="title_start">Error en el Sistema - Ciberseguridad</string>
+    <string name="btn_start">Iniciar Investigación</string>
+    <string name="btn_yes">Sí</string>
+    <string name="btn_no">No</string>
+    <string name="btn_eliminate">Descartar Sospechoso</string>
+    <string name="btn_next_round">Siguiente Pregunta</string>
+    <string name="victory_title">¡Sistema Salvado!</string>
+    <string name="defeat_title">¡Sistema Colapsado!</string>
+    <string name="btn_play_again">Jugar de Nuevo</string>
+    <string name="label_round">Ronda</string>
+    <string name="label_eliminated">ELIMINADO</string>
+</resources>

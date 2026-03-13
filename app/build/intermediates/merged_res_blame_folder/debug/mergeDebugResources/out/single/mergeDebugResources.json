@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_3.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_3.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_10.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_10.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\raw_defeat.mp3.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\raw\\defeat.mp3"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_5.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_5.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\raw_victory.mp3.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\raw\\victory.mp3"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_8.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_8.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_app_logo.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\app_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_12.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_12.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_1.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_1.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-hdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_6.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_6.png"
+    },
+    {
+        "merged": "com.serverfail.game.app-debug-50:/drawable_pizarra_fondo.jpg.flat",
+        "source": "com.serverfail.game.app-main-52:/drawable/pizarra_fondo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_4.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_4.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_2.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_2.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-mdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\raw_click.mp3.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\raw\\click.mp3"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_11.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_11.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_9.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_9.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_personaje_7.png.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\personaje_7.png"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\raw_open.mp3.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\raw\\open.mp3"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\raw_eliminate.mp3.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\raw\\eliminate.mp3"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-debug-50:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\USUARIO\\.gradle\\daemon\\9.0.0\\com.serverfail.game.app-main-52:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    }
+]

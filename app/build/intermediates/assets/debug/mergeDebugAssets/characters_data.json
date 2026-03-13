@@ -1,0 +1,16 @@
+{
+  "characters": [
+    { "id": 1, "name": "Carlos 'El Senior' Mendoza", "image": "personaje_1", "archetype": "El Senior Agotado", "age": 52, "department": "Infraestructura", "personalityTraits": ["siempre cansado", "usa contraseñas simples"], "habits": ["café en el escritorio"] },
+    { "id": 2, "name": "Patricia 'La Gerenta' Ruiz", "image": "personaje_2", "archetype": "La Gerente Boomer", "age": 48, "department": "Dirección", "personalityTraits": ["imprime los correos"], "habits": ["volumen muy alto"] },
+    { "id": 3, "name": "Ana 'RRHH' Martínez", "image": "personaje_3", "archetype": "La de RRHH Entusiasta", "age": 28, "department": "Recursos Humanos", "personalityTraits": ["organiza team buildings"], "habits": ["habla de su gato"] },
+    { "id": 4, "name": "Miguel 'El Tech' Gómez", "image": "personaje_4", "archetype": "El Desarrollador Bohemio", "age": 32, "department": "Desarrollo", "personalityTraits": ["trabaja de noche"], "habits": ["duerme en la oficina"] },
+    { "id": 5, "name": "Laura 'La Newbie' Sánchez", "image": "personaje_5", "archetype": "La Becaria Tecnológica", "age": 22, "department": "Soporte Nivel 1", "personalityTraits": ["nacida con smartphone"], "habits": ["stickers en su laptop"] },
+    { "id": 6, "name": "Roberto 'El security' Fernández", "image": "personaje_6", "archetype": "El de Seguridad Paranóico", "age": 45, "department": "Ciberseguridad", "personalityTraits": ["cambia contraseña semanal"], "habits": ["tapa la cámara web"] },
+    { "id": 7, "name": "Sofía 'La multitarea' López", "image": "personaje_7", "archetype": "La Queen del Multitasking", "age": 35, "department": "Operaciones", "personalityTraits": ["50 pestañas abiertas"], "habits": ["come mientras trabaja"] },
+    { "id": 8, "name": "Carmen 'La oficina' Díaz", "image": "personaje_8", "archetype": "El del Sistema Legacy", "age": 58, "department": "Mainframe", "personalityTraits": ["conoce el COBOL"], "habits": ["documenta en papel"] },
+    { "id": 9, "name": "Elena 'La data' Núñez", "image": "personaje_9", "archetype": "La Analista de Datos", "age": 30, "department": "Business Intelligence", "personalityTraits": ["ve patrones en todo"], "habits": ["comparte gráficos"] },
+    { "id": 10, "name": "Diego 'El cloud' Ramírez", "image": "personaje_10", "archetype": "El DevOps Cloud", "age": 29, "department": "Cloud Infrastructure", "personalityTraits": ["vive en AWS"], "habits": ["deploya los viernes"] },
+    { "id": 11, "name": "Javier 'El legacy' Torres ", "image": "personaje_11", "archetype": "La de Administración", "age": 50, "department": "Administración", "personalityTraits": ["sabe dónde está todo"], "habits": ["hace café para todos"] },
+    { "id": 12, "name": "Pablo 'El Junior' Castillo", "image": "personaje_12", "archetype": "El Junior con Suerte", "age": 24, "department": "Desarrollo Junior", "personalityTraits": ["copia de StackOverflow"], "habits": ["celebra pequeños wins"] }
+  ]
+}

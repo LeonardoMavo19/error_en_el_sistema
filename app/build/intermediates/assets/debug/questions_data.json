@@ -1,0 +1,255 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "¿Usa '123456' como contraseña?",
+      "category": "security"
+    },
+    {
+      "id": 2,
+      "question": "¿Manda notas de voz de más de 3 minutos?",
+      "category": "communication"
+    },
+    {
+      "id": 3,
+      "question": "¿Imprime los correos electrónicos?",
+      "category": "habits"
+    },
+    {
+      "id": 4,
+      "question": "¿Dice 'en mis tiempos' al menos una vez por día?",
+      "category": "personality"
+    },
+    {
+      "id": 5,
+      "question": "¿Tiene más de 3 dispositivos electrónicos en su escritorio?",
+      "category": "workspace"
+    },
+    {
+      "id": 6,
+      "question": "¿Trabaja mejor después de las 6pm?",
+      "category": "schedule"
+    },
+    {
+      "id": 7,
+      "question": "¿Usa gestor de contraseñas?",
+      "category": "security"
+    },
+    {
+      "id": 8,
+      "question": "¿Celebra el cumpleaños de sus compañeros?",
+      "category": "social"
+    },
+    {
+      "id": 9,
+      "question": "¿Duerme en la oficina al menos una vez por semana?",
+      "category": "work_habits"
+    },
+    {
+      "id": 10,
+      "question": "¿Tiene plantas en su espacio de trabajo?",
+      "category": "workspace"
+    },
+    {
+      "id": 11,
+      "question": "¿Responde los emails con 'ok' sin más contexto?",
+      "category": "communication"
+    },
+    {
+      "id": 12,
+      "question": "¿Sabe lo que es un contenedor de Docker?",
+      "category": "tech_knowledge"
+    },
+    {
+      "id": 13,
+      "question": "¿Usa post-its para recordar cosas?",
+      "category": "organization"
+    },
+    {
+      "id": 14,
+      "question": "¿Ha mencionado 'brecha de seguridad' esta semana?",
+      "category": "security"
+    },
+    {
+      "id": 15,
+      "question": "¿Come mientras trabaja la mayor parte del día?",
+      "category": "habits"
+    },
+    {
+      "id": 16,
+      "question": "¿Conoce el lenguaje COBOL?",
+      "category": "tech_knowledge"
+    },
+    {
+      "id": 17,
+      "question": "¿Hace tablas dinámicas en Excel sin pestañear?",
+      "category": "tech_skills"
+    },
+    {
+      "id": 18,
+      "question": "¿Automatiza tareas repetitivas con scripts?",
+      "category": "tech_skills"
+    },
+    {
+      "id": 19,
+      "question": "¿Llega primero a la oficina y sale último?",
+      "category": "schedule"
+    },
+    {
+      "id": 20,
+      "question": "¿Tiene stickers en su laptop?",
+      "category": "workspace"
+    },
+    {
+      "id": 21,
+      "question": "¿Guarda archivos en disquetes o CDs?",
+      "category": "tech_habits"
+    },
+    {
+      "id": 22,
+      "question": "¿Comparte su pantalla sin querer en reuniones?",
+      "category": "habits"
+    },
+    {
+      "id": 23,
+      "question": "¿Tiene café como essentials en su escritorio?",
+      "category": "workspace"
+    },
+    {
+      "id": 24,
+      "question": "¿Trabaja con múltiples monitores?",
+      "category": "workspace"
+    },
+    {
+      "id": 25,
+      "question": "¿Dice 'esto escala' cuando habla de proyectos?",
+      "category": "tech_jargon"
+    },
+    {
+      "id": 26,
+      "question": "¿Sabe usar un exprimidor de naranja en la oficina?",
+      "category": "office_life"
+    },
+    {
+      "id": 27,
+      "question": "¿Hace deploys los viernes por la tarde?",
+      "category": "work_habits"
+    },
+    {
+      "id": 28,
+      "question": "¿Pregunta 'por qué?' más de 5 veces al día?",
+      "category": "personality"
+    },
+    {
+      "id": 29,
+      "question": "¿Tapa la cámara web de su laptop?",
+      "category": "security"
+    },
+    {
+      "id": 30,
+      "question": "¿Usa Discord para comunicaciones de trabajo?",
+      "category": "communication"
+    },
+    {
+      "id": 31,
+      "question": "¿Guarda todo en la nube (Google Drive, Dropbox)?",
+      "category": "tech_habits"
+    },
+    {
+      "id": 32,
+      "question": "¿Hace descansos para estirar o caminar?",
+      "category": "wellness"
+    },
+    {
+      "id": 33,
+      "question": "¿Nombra a sus plantas de oficina?",
+      "category": "personality"
+    },
+    {
+      "id": 34,
+      "question": "¿Usa terminal/consola para todo?",
+      "category": "tech_skills"
+    },
+    {
+      "id": 35,
+      "question": "¿Tiene fotos de familia como fondo de pantalla?",
+      "category": "personalization"
+    },
+    {
+      "id": 36,
+      "question": "¿Copia código de StackOverflow?",
+      "category": "work_habits"
+    },
+    {
+      "id": 37,
+      "question": "¿Habla de bienestar mental en el trabajo?",
+      "category": "social"
+    },
+    {
+      "id": 38,
+      "question": "¿Le tiene miedo a los USBs desconocidos?",
+      "category": "security"
+    },
+    {
+      "id": 39,
+      "question": "¿Organiza team buildings o actividades de oficina?",
+      "category": "social"
+    },
+    {
+      "id": 40,
+      "question": "¿Dice 'funciona en mi máquina' cuando algo falla?",
+      "category": "tech_jargon"
+    },
+    {
+      "id": 41,
+      "question": "¿Tiene un cajón secreto con snacks?",
+      "category": "office_life"
+    },
+    {
+      "id": 42,
+      "question": "¿Sabe dónde está todo en la oficina?",
+      "category": "office_life"
+    },
+    {
+      "id": 43,
+      "question": "¿Trabaja sin mouse, solo con teclado?",
+      "category": "tech_skills"
+    },
+    {
+      "id": 44,
+      "question": "¿Usa emojis en emails que parecen formales?",
+      "category": "communication"
+    },
+    {
+      "id": 45,
+      "question": "¿Tiene un termo de energía超大 size?",
+      "category": "habits"
+    },
+    {
+      "id": 46,
+      "question": "¿Niega los errores diciendo 'yo no fui'?",
+      "category": "personality"
+    },
+    {
+      "id": 47,
+      "question": "¿Comparte los rumores de la oficina?",
+      "category": "social"
+    },
+    {
+      "id": 48,
+      "question": "¿Lee documentación antes de probar algo?",
+      "category": "work_style"
+    },
+    {
+      "id": 49,
+      "question": "¿Hace 'esto funciona en mi máquina' cuando falla?",
+      "category": "tech_jargon"
+    },
+    {
+      "id": 50,
+      "question": "¿Cierra las ventanas del navegador con ctrl+W instintivamente?",
+      "category": "habits"
+    }
+  ]
+}
+

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF5722</color>
+    <color name="background">#ECEFF1</color>
+    <color name="banner_black">#212121</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_border">#1A237E</color>
+    <color name="culprit">#F44336</color>
+    <color name="eliminated">#9E9E9E</color>
+    <color name="on_background">#212121</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D1642</color>
+    <color name="secondary">#00BCD4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="suspect">#4CAF50</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <string name="app_name">Server Fail</string>
+    <string name="btn_detective">Soy Detective</string>
+    <string name="btn_eliminate">Eliminar Sospechoso</string>
+    <string name="btn_next_round">Siguiente Ronda</string>
+    <string name="btn_no">No</string>
+    <string name="btn_play_again">Jugar de Nuevo</string>
+    <string name="btn_start">Iniciar Juego</string>
+    <string name="btn_sysadmin">Soy Sysadmin</string>
+    <string name="btn_yes">Sí</string>
+    <string name="defeat_title">¡Sistema Colapsado!</string>
+    <string name="instruction_detective">Eres Detective. Elimina sospechosos basándote en las respuestas.</string>
+    <string name="instruction_sysadmin">Eres el Sysadmin. Conoces al culpable. Responde Sí o No a las preguntas.</string>
+    <string name="label_answer">Respuesta</string>
+    <string name="label_culprit">Culpable</string>
+    <string name="label_eliminated">ELIMINADO</string>
+    <string name="label_innocent">Inocente</string>
+    <string name="label_question">Pregunta</string>
+    <string name="label_questions_used">Preguntas Usadas</string>
+    <string name="label_remaining">Restantes</string>
+    <string name="label_round">Ronda</string>
+    <string name="label_suspects">Sospechosos</string>
+    <string name="label_time_lost">Tiempo Perdido</string>
+    <string name="label_who_is_culprit">¿Quién crees que es el culpable?</string>
+    <string name="select_culprit">Selecciona al culpable</string>
+    <string name="title_start">Server Fail - Soporte Técnico</string>
+    <string name="victory_title">¡Sistema Salvado!</string>
+    <style name="Theme.ServerFail" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1A237E</item>
+        <item name="android:navigationBarColor">#1A237E</item>
+    </style>
+</resources>

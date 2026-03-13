@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    
+    <!-- Server icon -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M34,35h40v8h-40z"/>
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M34,47h40v8h-40z"/>
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M34,59h40v8h-40z"/>
+    
+    <!-- Status lights -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M38,39m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M38,51m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M38,63m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    
+    <!-- Warning symbol -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M54,24l-8,14h16z"/>
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M52,35h4v4h-4z"/>
+</vector>
+
