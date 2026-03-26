@@ -10,6 +10,7 @@ class SoundManager(private val context: Context) {
 
     private val soundPool: SoundPool
     private val sounds = mutableMapOf<Int, Int>()
+    private var clockStreamId: Int = 0
     private var isOpenPlayed = false
 
     init {
@@ -19,20 +20,22 @@ class SoundManager(private val context: Context) {
             .build()
 
         soundPool = SoundPool.Builder()
-            .setMaxStreams(5)
+            .setMaxStreams(10)
             .setAudioAttributes(audioAttributes)
             .build()
 
-        // Cargar sonidos rápidos en SoundPool (memoria RAM)
         sounds[R.raw.click] = soundPool.load(context, R.raw.click, 1)
         sounds[R.raw.eliminate] = soundPool.load(context, R.raw.eliminate, 1)
         sounds[R.raw.victory] = soundPool.load(context, R.raw.victory, 1)
         sounds[R.raw.defeat] = soundPool.load(context, R.raw.defeat, 1)
+        
+        try {
+            sounds[R.raw.evento] = soundPool.load(context, R.raw.evento, 1)
+        } catch (e: Exception) {}
+        
+        sounds[R.raw.clock] = soundPool.load(context, R.raw.clock, 1)
     }
 
-    /**
-     * Reproduce el sonido de apertura usando MediaPlayer (el método que funciona seguro para intro)
-     */
     fun playOpen() {
         if (!isOpenPlayed) {
             try {
@@ -50,6 +53,22 @@ class SoundManager(private val context: Context) {
     fun playEliminate() = play(R.raw.eliminate)
     fun playVictory() = play(R.raw.victory)
     fun playDefeat() = play(R.raw.defeat)
+    fun playEvent() = play(R.raw.evento)
+    
+    fun playClock() {
+        stopClock() // Evitar duplicados
+        val soundId = sounds[R.raw.clock]
+        if (soundId != null && soundId != 0) {
+            clockStreamId = soundPool.play(soundId, 1f, 1f, 1, 0, 1f)
+        }
+    }
+
+    fun stopClock() {
+        if (clockStreamId != 0) {
+            soundPool.stop(clockStreamId)
+            clockStreamId = 0
+        }
+    }
 
     private fun play(resId: Int) {
         val soundId = sounds[resId]

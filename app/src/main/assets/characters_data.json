@@ -11,6 +11,16 @@
     { "id": 9, "name": "Elena 'La data' Núñez", "image": "personaje_9", "archetype": "La Analista de Datos", "age": 30, "department": "Business Intelligence", "personalityTraits": ["ve patrones en todo"], "habits": ["comparte gráficos"] },
     { "id": 10, "name": "Diego 'El cloud' Ramírez", "image": "personaje_10", "archetype": "El DevOps Cloud", "age": 29, "department": "Cloud Infrastructure", "personalityTraits": ["vive en AWS"], "habits": ["deploya los viernes"] },
     { "id": 11, "name": "Javier 'El legacy' Torres ", "image": "personaje_11", "archetype": "La de Administración", "age": 50, "department": "Administración", "personalityTraits": ["sabe dónde está todo"], "habits": ["hace café para todos"] },
-    { "id": 12, "name": "Pablo 'El Junior' Castillo", "image": "personaje_12", "archetype": "El Junior con Suerte", "age": 24, "department": "Desarrollo Junior", "personalityTraits": ["copia de StackOverflow"], "habits": ["celebra pequeños wins"] }
+    { "id": 12, "name": "Pablo 'El Junior' Castillo", "image": "personaje_12", "archetype": "El Junior con Suerte", "age": 24, "department": "Desarrollo Junior", "personalityTraits": ["copia de StackOverflow"], "habits": ["celebra pequeños wins"] },
+    { "id": 13, "name": "Ricardo 'El Gamer'", "image": "personaje_13", "archetype": "El Jugador Empedernido", "age": 25, "department": "QA", "personalityTraits": ["reacción rápida"], "habits": ["juega en el break"] },
+    { "id": 14, "name": "Marta 'La Diseñadora'", "image": "personaje_14", "archetype": "La Artista Digital", "age": 27, "department": "Diseño", "personalityTraits": ["perfeccionista"], "habits": ["dibuja en reuniones"] },
+    { "id": 15, "name": "Luis 'El Redes'", "image": "personaje_15", "archetype": "El Señor de los Cables", "age": 40, "department": "Networking", "personalityTraits": ["habla en binario"], "habits": ["lleva cables encima"] },
+    { "id": 16, "name": "Sandra 'La IA'", "image": "personaje_16", "archetype": "La Experta en Machine Learning", "age": 31, "department": "I+D", "personalityTraits": ["lógica pura"], "habits": ["habla con los bots"] },
+    { "id": 17, "name": "Oscar 'El Soporte'", "image": "personaje_17", "archetype": "El Héroe del Hardware", "age": 38, "department": "IT Support", "personalityTraits": ["muy paciente"], "habits": ["reinicia todo"] },
+    { "id": 18, "name": "Julia 'La Legal'", "image": "personaje_18", "archetype": "La Abogada del Código", "age": 42, "department": "Legal", "personalityTraits": ["lee la letra pequeña"], "habits": ["cita los términos"] },
+    { "id": 19, "name": "Fernando 'El Hacker'", "image": "personaje_19", "archetype": "El de Sombrero Blanco", "age": 33, "department": "Pentesting", "personalityTraits": ["siempre dudando"], "habits": ["usa terminal negra"] },
+    { "id": 20, "name": "Rosa 'La Financiera'", "image": "personaje_20", "archetype": "La Contable del Sistema", "age": 46, "department": "Finanzas", "personalityTraits": ["cuida el presupuesto"], "habits": ["usa Excel para todo"] },
+    { "id": 21, "name": "Hugo 'El Comercial'", "image": "personaje_21", "archetype": "El Vendedor de Humo", "age": 36, "department": "Ventas", "personalityTraits": ["muy carismático"], "habits": ["siempre al teléfono"] },
+    { "id": 22, "name": "Beatriz 'La Scrum'", "image": "personaje_22", "archetype": "La Master de la Agilidad", "age": 34, "department": "Gestión", "personalityTraits": ["odias los delays"], "habits": ["mueve post-its"] }
   ]
 }

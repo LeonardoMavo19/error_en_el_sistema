@@ -22,15 +22,23 @@ class MainActivity : ComponentActivity() {
                 
                 GameScreen(
                     gameState = gameState,
-                    onAnswerYes = { viewModel.answerQuestion(true) },
-                    onAnswerNo = { viewModel.answerQuestion(false) },
+                    onAnswerYes = { viewModel.answerQuestion("SÍ") },
+                    onAnswerNo = { viewModel.answerQuestion("NO") },
+                    onSetFakeQuestion = { viewModel.setFakeQuestion(it) },
                     onEliminate = { viewModel.eliminateSuspect(it) },
                     onNextRound = { viewModel.nextRound() },
                     onPlayAgain = { viewModel.playAgain() },
                     onStartAnswering = { viewModel.startWitnessAnswering() },
-                    onStartGame = { viewModel.startGame() },
+                    onStartGame = { viewModel.startGame(it) },
                     onProceedToWitness = { viewModel.proceedToWitness() },
                     onOpenSound = { viewModel.playOpenSound() },
+                    onUseHack = { viewModel.useHack(it) },
+                    onRandomEliminate = { viewModel.forceRandomElimination() },
+                    onClockSound = { viewModel.playClockSound() },
+                    onStopClockSound = { viewModel.stopClockSound() },
+                    onEventSound = { viewModel.playEventSound() },
+                    onTogglePause = { viewModel.togglePause() },
+                    onGoToMenu = { viewModel.goToMenu() },
                     modifier = Modifier.fillMaxSize()
                 )
             }

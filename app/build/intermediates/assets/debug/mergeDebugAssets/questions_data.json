@@ -62,12 +62,12 @@
     },
     {
       "id": 13,
-      "question": "¿Usa post-its para recordar cosas?",
+      "question": "¿Usa notitas para recordar cosas?",
       "category": "organization"
     },
     {
       "id": 14,
-      "question": "¿Ha mencionado 'brecha de seguridad' esta semana?",
+      "question": "¿Hay cables enredados formando una verdadera telaraña en el trabajo?",
       "category": "security"
     },
     {
@@ -112,7 +112,7 @@
     },
     {
       "id": 23,
-      "question": "¿Tiene café como essentials en su escritorio?",
+      "question": "¿Tiene café como esencial en su escritorio?",
       "category": "workspace"
     },
     {
@@ -122,12 +122,12 @@
     },
     {
       "id": 25,
-      "question": "¿Dice 'esto escala' cuando habla de proyectos?",
+      "question": "¿Dice 'esto tiene potencial' cuando habla de sus proyectos?",
       "category": "tech_jargon"
     },
     {
       "id": 26,
-      "question": "¿Sabe usar un exprimidor de naranja en la oficina?",
+      "question": "¿Su teclado tiene las teclas “Ctrl”, “Z” gastadas hasta el punto de no verse los caracteres?",
       "category": "office_life"
     },
     {
@@ -137,7 +137,7 @@
     },
     {
       "id": 28,
-      "question": "¿Pregunta 'por qué?' más de 5 veces al día?",
+      "question": "¿Pregunta 'Como lo hago?' más de 5 veces al día?",
       "category": "personality"
     },
     {
@@ -147,7 +147,7 @@
     },
     {
       "id": 30,
-      "question": "¿Usa Discord para comunicaciones de trabajo?",
+      "question": "¿Usa walkie talkie para comunicaciones de trabajo?",
       "category": "communication"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "id": 36,
-      "question": "¿Copia código de StackOverflow?",
+      "question": "¿Copia código de internet?",
       "category": "work_habits"
     },
     {
@@ -192,12 +192,12 @@
     },
     {
       "id": 39,
-      "question": "¿Organiza team buildings o actividades de oficina?",
+      "question": "¿Organiza actividades con sus compañeros ?",
       "category": "social"
     },
     {
       "id": 40,
-      "question": "¿Dice 'funciona en mi máquina' cuando algo falla?",
+      "question": "¿Dice 'funcionaba en mi máquina' cuando algo falla?",
       "category": "tech_jargon"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "id": 49,
-      "question": "¿Hace 'esto funciona en mi máquina' cuando falla?",
+      "question": "¿Lleva una libreta donde ha dibujado a todos sus compañeros, y a cada uno le ha puesto un código de error al lado?",
       "category": "tech_jargon"
     },
     {

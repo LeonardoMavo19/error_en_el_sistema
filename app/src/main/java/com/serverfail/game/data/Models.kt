@@ -27,13 +27,31 @@ data class Question(
 data class QuestionsData(val questions: List<Question>)
 
 enum class GamePhase {
-    START_MENU,          // Menú inicial con "Comenzar"
-    RULES_SCREEN,        // Mostrar reglas del juego
-    TESTIGO_REVEAL,      // Mostrar quién es el culpable al Testigo
-    TESTIGO_ANSWER,      // El testigo responde la pregunta
-    DETECTIVE_PHASE,     // Los detectives ven respuesta y eliminan
+    START_MENU,
+    RULES_SCREEN,
+    TESTIGO_REVEAL,
+    TESTIGO_ANSWER,
+    DETECTIVE_PHASE,
     VICTORY,
     DEFEAT
+}
+
+enum class GameMode {
+    NORMAL,
+    INVESTIGATOR
+}
+
+enum class RandomEvent {
+    NONE,
+    SERVER_DOWN,
+    LEAK,
+    SECURITY_BREACH
+}
+
+enum class HackType {
+    SECURITY_CAMERA,
+    PHISHING,
+    INNOCENTS
 }
 
 data class GameState(
@@ -41,14 +59,23 @@ data class GameState(
     val questions: List<Question> = emptyList(),
     val culpritId: Int = -1,
     val currentQuestionIndex: Int = 0,
-    val currentAnswer: Boolean? = null,
+    val currentAnswer: String? = null,
+    val fakeQuestion: String? = null,
     val eliminatedIds: Set<Int> = emptySet(),
     val gamePhase: GamePhase = GamePhase.START_MENU,
+    val gameMode: GameMode = GameMode.NORMAL,
     val questionsUsed: Int = 0,
     val currentRound: Int = 1,
     val hasEliminatedInRound: Boolean = false,
+    val eliminationsInCurrentRound: Int = 0,
     val startTimeMillis: Long = 0,
-    val endTimeMillis: Long = 0
+    val endTimeMillis: Long = 0,
+    val totalPausedTimeMillis: Long = 0, // Nuevo: Tiempo total en pausa
+    val pauseStartTimeMillis: Long = 0, // Nuevo: Cuándo se inició la pausa actual
+    val isPaused: Boolean = false,       // Nuevo: Estado de pausa
+    val activeEvent: RandomEvent = RandomEvent.NONE,
+    val usedHack: HackType? = null,
+    val isHackSpent: Boolean = false
 ) {
     val currentQuestion: Question?
         get() = questions.getOrNull(currentQuestionIndex)
@@ -57,5 +84,15 @@ data class GameState(
         get() = characters.size - eliminatedIds.size
 
     val durationSeconds: Long
-        get() = if (endTimeMillis > startTimeMillis) (endTimeMillis - startTimeMillis) / 1000 else 0
+        get() {
+            val totalTime = if (endTimeMillis > startTimeMillis) {
+                endTimeMillis - startTimeMillis - totalPausedTimeMillis
+            } else {
+                System.currentTimeMillis() - startTimeMillis - totalPausedTimeMillis
+            }
+            return if (totalTime > 0) totalTime / 1000 else 0
+        }
+
+    val requiredEliminations: Int
+        get() = if (gameMode == GameMode.INVESTIGATOR && activeEvent == RandomEvent.SECURITY_BREACH) 3 else 1
 }
